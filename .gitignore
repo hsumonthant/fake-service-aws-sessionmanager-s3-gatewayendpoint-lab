@@ -1,0 +1,28 @@
+cat > .gitignore <<'EOF'
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+tfplan
+destroy.tfplan
+crash.log
+crash.*.log
+*.tfvars
+!*.example.tfvars
+
+# Packer
+packer_cache/
+*.pkrvars.hcl
+
+# Secrets and credentials
+.env
+.env.*
+*.pem
+*.key
+.aws/
+
+# OS / Editor
+.DS_Store
+.vscode/
+EOF
